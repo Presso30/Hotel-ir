@@ -1,0 +1,5 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lumen">
+  <rect width="120" height="120" rx="28" fill="#101c1a"/>
+  <path d="M60 20 L84 60 L60 100 L36 60 Z" fill="#c58b4b"/>
+  <circle cx="60" cy="60" r="8" fill="#f5f1e8"/>
+</svg>

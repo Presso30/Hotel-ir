@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[NOM_HOTEL] — Hotel de charme a [VILLE]</title>
+  <meta name="description" content="[NOM_HOTEL] a [VILLE] : chambres confortables, service attentionne, reservation simple par WhatsApp.">
+  <meta property="og:title" content="[NOM_HOTEL] — Hotel de charme a [VILLE]">
+  <meta property="og:description" content="[NOM_HOTEL] a [VILLE] : chambres confortables, service attentionne, reservation simple par WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="[URL_SITE]/index.html">
+  <meta property="og:image" content="[URL_SITE]/assets/images/hero/hero.svg">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="[NOM_HOTEL] — Hotel de charme a [VILLE]">
+  <meta name="twitter:description" content="[NOM_HOTEL] a [VILLE] : chambres confortables, service attentionne, reservation simple par WhatsApp.">
+  <meta name="twitter:image" content="[URL_SITE]/assets/images/hero/hero.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Hotel",
+      "name": "[NOM_HOTEL]",
+      "url": "[URL_SITE]",
+      "telephone": "[TEL]",
+      "email": "[EMAIL]",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "[ADRESSE]",
+        "addressLocality": "[VILLE]",
+        "addressRegion": "[REGION]",
+        "postalCode": "[CODE_POSTAL]",
+        "addressCountry": "[PAYS]"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "[LAT]",
+        "longitude": "[LNG]"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <noscript>
+    <div class="site-header">
+      <a class="brand" href="index.html"><img src="assets/logo/logo.svg" alt="[NOM_HOTEL]"></a>
+      <nav class="site-nav">
+        <a href="index.html">Accueil</a>
+        <a href="rooms.html">Chambres</a>
+        <a href="dining.html">Restaurant & Bar</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </noscript>
+
+  <main>
+    <section class="hero" data-reveal>
+      <div class="hero-content">
+        <p class="eyebrow">Hotel de charme — [QUARTIER]</p>
+        <h1>Votre sejour serein a [VILLE], loin du bruit.</h1>
+        <p class="lead">[NOM_HOTEL] propose un confort premium, un service attentionne et un emplacement central. Echangez directement avec la reception sur WhatsApp.</p>
+        <div class="hero-actions">
+          <a class="btn whatsapp" data-wa-template="availability" href="https://wa.me/[WHATSAPP]">Reserver sur WhatsApp</a>
+          <a class="btn ghost" href="tel:[TEL]">Appeler</a>
+          <a class="btn ghost" href="contact.html">Demander un devis</a>
+        </div>
+        <p class="form-note">Reponse rapide, sans attente. Paiement flexible sur place.</p>
+        <div class="hero-meta">
+          <div>
+            <span>Arrivee</span>
+            <strong>15:00</strong>
+          </div>
+          <div>
+            <span>Depart</span>
+            <strong>11:00</strong>
+          </div>
+          <div>
+            <span>Contact direct</span>
+            <strong>[TEL]</strong>
+          </div>
+        </div>
+      </div>
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/images/hero/hero.svg" alt="Ambiance [NOM_HOTEL]">
+      </div>
+    </section>
+
+    <section class="section" data-reveal>
+      <div class="section-head">
+        <h2>Des essentiels, plus la tranquillite</h2>
+        <p>Un emplacement paisible et des services clairs pour une decision simple.</p>
+      </div>
+      <div class="benefit-grid">
+        <article class="benefit-card">
+          <h3>Wi-Fi fiable</h3>
+          <p>Connexion stable pour travail et loisirs.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Climatisation discrete</h3>
+          <p>Confort optimal en toute saison.</p>
+        </article>
+        <article class="benefit-card">
+          <h3>Parking securise</h3>
+          <p>Arrivee facile, acces surveille.</p>
+        </article>
+      </div>
+      <div class="cta-actions">
+        <a class="btn whatsapp" data-wa-template="best_price" href="https://wa.me/[WHATSAPP]">Reserver sur WhatsApp</a>
+        <a class="btn ghost" href="tel:[TEL]">Appeler</a>
+      </div>
+      <p class="form-note">Conseils personnalises par notre equipe, sans engagement.</p>
+    </section>
+
+    <section class="section alt" data-reveal>
+      <div class="section-head">
+        <h2>Chambres populaires</h2>
+        <p>Trois choix clairs, avec reservation immediate.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <img src="assets/images/rooms/standard.svg" alt="Chambre Standard">
+          <div class="card-body">
+            <h3>Standard</h3>
+            <p>Lit queen, douche pluie, minibar artisanal.</p>
+            <span>A partir de [PRIX_STANDARD]</span>
+          </div>
+          <div class="cta-actions">
+            <a class="btn ghost" href="rooms.html">Voir details</a>
+            <a class="btn whatsapp" data-wa-template="standard_dates" href="https://wa.me/[WHATSAPP]" data-room="Standard">Reserver</a>
+          </div>
+          <p class="form-note">Confirmation rapide par WhatsApp.</p>
+        </article>
+        <article class="card">
+          <img src="assets/images/rooms/deluxe.svg" alt="Chambre Deluxe">
+          <div class="card-body">
+            <h3>Deluxe</h3>
+            <p>Balcon prive, coin lecture, salle de bain terrazzo.</p>
+            <span>A partir de [PRIX_DELUXE]</span>
+          </div>
+          <div class="cta-actions">
+            <a class="btn ghost" href="rooms.html">Voir details</a>
+            <a class="btn whatsapp" data-wa-template="deluxe_dates" href="https://wa.me/[WHATSAPP]" data-room="Deluxe">Reserver</a>
+          </div>
+          <p class="form-note">Disponibilites mises a jour en direct.</p>
+        </article>
+        <article class="card">
+          <img src="assets/images/rooms/suite.svg" alt="Suite Signature">
+          <div class="card-body">
+            <h3>Suite Signature</h3>
+            <p>Salon separe, baignoire ilot, vue panoramique.</p>
+            <span>A partir de [PRIX_SUITE]</span>
+          </div>
+          <div class="cta-actions">
+            <a class="btn ghost" href="rooms.html">Voir details</a>
+            <a class="btn whatsapp" data-wa-template="suite_dates" href="https://wa.me/[WHATSAPP]" data-room="Suite Signature">Reserver</a>
+          </div>
+          <p class="form-note">Equipe dediee pour les suites.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" data-reveal>
+      <div class="section-head">
+        <h2>Preuves & ambiance</h2>
+        <p>Un lieu calme, deja recommande par nos visiteurs.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="assets/images/gallery/g1.svg" alt="Ambiance salon">
+        <img src="assets/images/gallery/g2.svg" alt="Coin lecture">
+        <img src="assets/images/gallery/g3.svg" alt="Lumiere naturelle">
+        <img src="assets/images/gallery/g4.svg" alt="Detail decoratif">
+        <img src="assets/images/gallery/g5.svg" alt="Espace commun">
+        <img src="assets/images/gallery/g6.svg" alt="Suite lumineuse">
+      </div>
+      <div class="review-card">
+        <h3>Avis clients</h3>
+        <p>"Service attentionne, chambre tres calme."</p>
+        <span>— Prenom N. (avis verifie)</span>
+      </div>
+      <div class="review-card">
+        <p>"Reservation rapide sur WhatsApp, equipe reactive."</p>
+        <span>— Prenom M. (avis verifie)</span>
+      </div>
+    </section>
+
+    <section class="section alt" data-reveal>
+      <div class="section-head">
+        <h2>Localisation</h2>
+        <p>[NOM_HOTEL] se situe a [QUARTIER], [VILLE].</p>
+      </div>
+      <div class="map-card">
+        <div class="map-visual" aria-hidden="true"></div>
+        <div>
+          <h3>Acces simple</h3>
+          <p>Transports proches, acces rapide depuis les axes principaux.</p>
+          <div class="cta-actions">
+            <a class="btn whatsapp" data-wa-template="availability" href="https://wa.me/[WHATSAPP]">Reserver sur WhatsApp</a>
+            <a class="btn ghost" href="contact.html">Contact</a>
+          </div>
+          <p class="form-note">Nous vous aidons avec l'itineraire.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-reveal>
+      <div class="section-head">
+        <h2>FAQ</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Check-in / Check-out</h3>
+          <p>Arrivee a partir de 15:00, depart jusqu'a 11:00.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Paiement</h3>
+          <p>Cartes bancaires, virement, paiement sur place.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Annulation</h3>
+          <p>Annulation flexible selon conditions choisies.</p>
+        </div>
+      </div>
+      <div class="cta-actions">
+        <a class="btn whatsapp" data-wa-template="availability" href="https://wa.me/[WHATSAPP]">Reserver sur WhatsApp</a>
+        <a class="btn ghost" href="tel:[TEL]">Appeler</a>
+      </div>
+      <p class="form-note">Une question ? Nous repondons rapidement.</p>
+    </section>
+
+    <section class="cta" data-reveal>
+      <div>
+        <h2>Confirmez vos dates facilement</h2>
+        <p>Un message suffit pour recevoir votre proposition.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn whatsapp" data-wa-template="availability" href="https://wa.me/[WHATSAPP]">Reserver sur WhatsApp</a>
+        <a class="btn ghost" href="contact.html">Demander un devis</a>
+      </div>
+      <p class="form-note">Traitement prioritaire des demandes WhatsApp.</p>
+    </section>
+
+    <section class="section alt" data-reveal>
+      <div class="section-head">
+        <h2>Offre / Packs</h2>
+        <p>Une presentation claire pour convaincre vos clients en demo.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>Starter</h3>
+            <p>Site vitrine essentiel, ideal pour demarrer.</p>
+            <span>A partir de [PRIX_STARTER]</span>
+          </div>
+          <div class="cta-actions">
+            <a class="btn ghost" href="contact.html">Demander un devis</a>
+            <a class="btn whatsapp" data-wa-template="corporate" href="https://wa.me/[WHATSAPP]">Par WhatsApp</a>
+          </div>
+          <p class="form-note">Delai rapide, contenu minimal.</p>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Pro</h3>
+            <p>Design premium, contenu enrichi et SEO complet.</p>
+            <span>A partir de [PRIX_PRO]</span>
+          </div>
+          <div class="cta-actions">
+            <a class="btn ghost" href="contact.html">Demander un devis</a>
+            <a class="btn whatsapp" data-wa-template="corporate" href="https://wa.me/[WHATSAPP]">Par WhatsApp</a>
+          </div>
+          <p class="form-note">Recommande pour une conversion forte.</p>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Premium</h3>
+            <p>Contenus sur-mesure, photos, blog et multilingue.</p>
+            <span>A partir de [PRIX_PREMIUM]</span>
+          </div>
+          <div class="cta-actions">
+            <a class="btn ghost" href="contact.html">Demander un devis</a>
+            <a class="btn whatsapp" data-wa-template="corporate" href="https://wa.me/[WHATSAPP]">Par WhatsApp</a>
+          </div>
+          <p class="form-note">Accompagnement complet.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="site-footer"></footer>
+  <noscript>
+    <div class="site-footer">
+      <div class="footer-brand">
+        <img src="assets/logo/logo_white.svg" alt="[NOM_HOTEL]">
+        <p>[NOM_HOTEL], [QUARTIER], [VILLE]</p>
+        <p>Tel: [TEL] — WhatsApp: [WHATSAPP] — Email: [EMAIL]</p>
+      </div>
+    </div>
+  </noscript>
+
+  <a class="whatsapp-sticky" data-wa-template="availability" href="https://wa.me/[WHATSAPP]">WhatsApp</a>
+
+  <div class="mobile-cta">
+    <a class="btn whatsapp" data-wa-template="availability" href="https://wa.me/[WHATSAPP]">WhatsApp</a>
+    <a class="btn ghost" href="tel:[TEL]">Appeler</a>
+    <a class="btn ghost" href="contact.html">Devis</a>
+  </div>
+
+  <script src="js/templates.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

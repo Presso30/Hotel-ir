@@ -1,0 +1,24 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ambiance calme et sereine">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5f0e7"/>
+      <stop offset="1" stop-color="#e0d6c6"/>
+    </linearGradient>
+    <linearGradient id="dune" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#caa161"/>
+      <stop offset="1" stop-color="#9f7a44"/>
+    </linearGradient>
+    <linearGradient id="quiet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a7a74" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0f1715" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" rx="80" fill="url(#sky)"/>
+  <circle cx="1100" cy="220" r="170" fill="#efe5d7"/>
+  <path d="M120 650 C340 520, 520 520, 740 650 C960 780, 1180 760, 1280 640" stroke="#b8a58a" stroke-width="32" fill="none" stroke-linecap="round"/>
+  <rect x="180" y="180" width="520" height="340" rx="40" fill="#ffffff"/>
+  <rect x="220" y="220" width="440" height="260" rx="32" fill="url(#quiet)"/>
+  <path d="M820 560 C900 480, 1020 480, 1100 560" stroke="url(#dune)" stroke-width="28" fill="none" stroke-linecap="round"/>
+  <circle cx="1030" cy="560" r="90" fill="#0f1715"/>
+  <circle cx="1030" cy="560" r="52" fill="#f5f0e7"/>
+</svg>

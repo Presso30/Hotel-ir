@@ -1,0 +1,37 @@
+{
+  "nom_hotel": "Hotel i5",
+  "ville": "Cocotomey",
+  "quartier": "[QUARTIER]",
+  "url_site": "[URL_SITE]",
+  "contacts": {
+    "tel": "[TEL]",
+    "whatsapp": "[WHATSAPP]",
+    "email": "[EMAIL]",
+    "adresse": "[ADRESSE]",
+    "region": "[REGION]",
+    "code_postal": "[CODE_POSTAL]",
+    "pays": "[PAYS]",
+    "lat": "[LAT]",
+    "lng": "[LNG]"
+  },
+  "prix_offres": {
+    "starter": "[PRIX_STARTER]",
+    "pro": "[PRIX_PRO]",
+    "premium": "[PRIX_PREMIUM]"
+  },
+  "prix": {
+    "standard": "[PRIX_STANDARD]",
+    "deluxe": "[PRIX_DELUXE]",
+    "suite": "[PRIX_SUITE]"
+  },
+  "services": [
+    "Wi-Fi fiable",
+    "Climatisation discrete",
+    "Parking securise"
+  ],
+  "social": {
+    "instagram": "[SOCIAL_INSTAGRAM]",
+    "facebook": "[SOCIAL_FACEBOOK]",
+    "linkedin": "[SOCIAL_LINKEDIN]"
+  }
+}
